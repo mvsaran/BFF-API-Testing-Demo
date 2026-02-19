@@ -1,0 +1,2251 @@
+{
+  "config": {
+    "configFile": "C:\\Users\\mvsar\\Projects\\BFFTEST\\playwright.config.ts",
+    "rootDir": "C:/Users/mvsar/Projects/BFFTEST/tests",
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": "C:\\Users\\mvsar\\Projects\\BFFTEST\\global-setup.ts",
+    "globalTeardown": "C:\\Users\\mvsar\\Projects\\BFFTEST\\global-teardown.ts",
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/mvsar/Projects/BFFTEST/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "BFF API Tests - Users",
+        "name": "BFF API Tests - Users",
+        "testDir": "C:/Users/mvsar/Projects/BFFTEST/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "tests/api/users.spec.ts"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "C:/Users/mvsar/Projects/BFFTEST/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "BFF API Tests - Products",
+        "name": "BFF API Tests - Products",
+        "testDir": "C:/Users/mvsar/Projects/BFFTEST/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "tests/api/products.spec.ts"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "C:/Users/mvsar/Projects/BFFTEST/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "BFF API Tests - Orders",
+        "name": "BFF API Tests - Orders",
+        "testDir": "C:/Users/mvsar/Projects/BFFTEST/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "tests/api/orders.spec.ts"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "C:/Users/mvsar/Projects/BFFTEST/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "BFF Integration Scenarios",
+        "name": "BFF Integration Scenarios",
+        "testDir": "C:/Users/mvsar/Projects/BFFTEST/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "tests/bff/bff-scenarios.spec.ts"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "html",
+        {
+          "outputFolder": "playwright-report",
+          "open": "never"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "playwright-report/results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "runAgents": "none",
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.58.2",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "api\\users.spec.ts",
+      "file": "api/users.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "👤 Users API — CRUD Operations",
+          "file": "api/users.spec.ts",
+          "line": 16,
+          "column": 6,
+          "specs": [
+            {
+              "title": "GET /users → returns list of users with correct shape",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "BFF API Tests - Users",
+                  "projectName": "BFF API Tests - Users",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 166,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-02-19T03:50:47.116Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "fe1b24ca564ee32ce980-79af9a694cfdfb12ad34",
+              "file": "api/users.spec.ts",
+              "line": 26,
+              "column": 9
+            },
+            {
+              "title": "GET /users → all returned users have valid roles",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "BFF API Tests - Users",
+                  "projectName": "BFF API Tests - Users",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 164,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-02-19T03:50:47.305Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "fe1b24ca564ee32ce980-063c0655716e1b13d341",
+              "file": "api/users.spec.ts",
+              "line": 43,
+              "column": 9
+            },
+            {
+              "title": "GET /users?role=admin → filters users by role",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "BFF API Tests - Users",
+                  "projectName": "BFF API Tests - Users",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 157,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-02-19T03:50:47.485Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "fe1b24ca564ee32ce980-7f3d2b0d494bbb370de7",
+              "file": "api/users.spec.ts",
+              "line": 52,
+              "column": 9
+            },
+            {
+              "title": "GET /users?_limit=2 → respects pagination limit",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "BFF API Tests - Users",
+                  "projectName": "BFF API Tests - Users",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 143,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-02-19T03:50:47.654Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "fe1b24ca564ee32ce980-354fbc04f43828fe5d54",
+              "file": "api/users.spec.ts",
+              "line": 59,
+              "column": 9
+            },
+            {
+              "title": "GET /users/1 → returns a single user by ID",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "BFF API Tests - Users",
+                  "projectName": "BFF API Tests - Users",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 155,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-02-19T03:50:47.811Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "fe1b24ca564ee32ce980-63ce45d344aa7b5c6a2b",
+              "file": "api/users.spec.ts",
+              "line": 66,
+              "column": 9
+            },
+            {
+              "title": "GET /users/9999 → returns 404 for non-existent user",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "BFF API Tests - Users",
+                  "projectName": "BFF API Tests - Users",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 141,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-02-19T03:50:47.977Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "fe1b24ca564ee32ce980-8f5a0bedaa65079d22c7",
+              "file": "api/users.spec.ts",
+              "line": 74,
+              "column": 9
+            },
+            {
+              "title": "POST /users → creates a new user with generated data",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "BFF API Tests - Users",
+                  "projectName": "BFF API Tests - Users",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 161,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-02-19T03:50:48.128Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "fe1b24ca564ee32ce980-49b815c6316aecd44d9d",
+              "file": "api/users.spec.ts",
+              "line": 81,
+              "column": 9
+            },
+            {
+              "title": "POST /users → creates an admin user",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "BFF API Tests - Users",
+                  "projectName": "BFF API Tests - Users",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 146,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-02-19T03:50:48.300Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "fe1b24ca564ee32ce980-0d8eac396a0366dd93f9",
+              "file": "api/users.spec.ts",
+              "line": 94,
+              "column": 9
+            },
+            {
+              "title": "POST /users → email must be unique (create two with same email)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "BFF API Tests - Users",
+                  "projectName": "BFF API Tests - Users",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 283,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-02-19T03:50:48.455Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "fe1b24ca564ee32ce980-7c47124a515303925e62",
+              "file": "api/users.spec.ts",
+              "line": 102,
+              "column": 9
+            },
+            {
+              "title": "PUT /users/2 → fully replaces user data",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "BFF API Tests - Users",
+                  "projectName": "BFF API Tests - Users",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 145,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-02-19T03:50:48.748Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "fe1b24ca564ee32ce980-94da052c55d3ff0b395a",
+              "file": "api/users.spec.ts",
+              "line": 118,
+              "column": 9
+            },
+            {
+              "title": "PATCH /users/3 → partially updates user (only phone)",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "BFF API Tests - Users",
+                  "projectName": "BFF API Tests - Users",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 147,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-02-19T03:50:48.903Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "fe1b24ca564ee32ce980-8f81dbf3a2d93bde89da",
+              "file": "api/users.spec.ts",
+              "line": 129,
+              "column": 9
+            },
+            {
+              "title": "PATCH /users/3 → partially updates role to admin",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "BFF API Tests - Users",
+                  "projectName": "BFF API Tests - Users",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 151,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-02-19T03:50:49.059Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "fe1b24ca564ee32ce980-eab9a267357df9878f36",
+              "file": "api/users.spec.ts",
+              "line": 139,
+              "column": 9
+            },
+            {
+              "title": "DELETE /users/:id → deletes a user and confirms 404 after",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "BFF API Tests - Users",
+                  "projectName": "BFF API Tests - Users",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 431,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-02-19T03:50:49.221Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "fe1b24ca564ee32ce980-82c37c03dcbcb72c213d",
+              "file": "api/users.spec.ts",
+              "line": 146,
+              "column": 9
+            },
+            {
+              "title": "DELETE /users/9999 → returns 404 for non-existent user",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "BFF API Tests - Users",
+                  "projectName": "BFF API Tests - Users",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 147,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-02-19T03:50:49.664Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "fe1b24ca564ee32ce980-a09ef158509227f2d7a1",
+              "file": "api/users.spec.ts",
+              "line": 159,
+              "column": 9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "api\\products.spec.ts",
+      "file": "api/products.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "📦 Products API — CRUD Operations",
+          "file": "api/products.spec.ts",
+          "line": 12,
+          "column": 6,
+          "specs": [
+            {
+              "title": "GET /products → returns list with correct product schema",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "BFF API Tests - Products",
+                  "projectName": "BFF API Tests - Products",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 202,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-02-19T03:50:53.747Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "dfce396d90f6eddde967-c3ffd9c9818eceec1e46",
+              "file": "api/products.spec.ts",
+              "line": 21,
+              "column": 9
+            },
+            {
+              "title": "GET /products → all prices are positive numbers",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "BFF API Tests - Products",
+                  "projectName": "BFF API Tests - Products",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 149,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-02-19T03:50:53.971Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "dfce396d90f6eddde967-9b724ec6388a267b6ff1",
+              "file": "api/products.spec.ts",
+              "line": 38,
+              "column": 9
+            },
+            {
+              "title": "GET /products → all stocks are non-negative",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "BFF API Tests - Products",
+                  "projectName": "BFF API Tests - Products",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 163,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-02-19T03:50:54.132Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "dfce396d90f6eddde967-2557e08dcb1fd2db879b",
+              "file": "api/products.spec.ts",
+              "line": 45,
+              "column": 9
+            },
+            {
+              "title": "GET /products?category=Electronics → filters by category",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "BFF API Tests - Products",
+                  "projectName": "BFF API Tests - Products",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 151,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-02-19T03:50:54.309Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "dfce396d90f6eddde967-c2d65572eade0d976b0d",
+              "file": "api/products.spec.ts",
+              "line": 52,
+              "column": 9
+            },
+            {
+              "title": "GET /products?category=Sports → filters by Sports category",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "BFF API Tests - Products",
+                  "projectName": "BFF API Tests - Products",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 147,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-02-19T03:50:54.473Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "dfce396d90f6eddde967-a37ad0c2e2a4ccb83460",
+              "file": "api/products.spec.ts",
+              "line": 59,
+              "column": 9
+            },
+            {
+              "title": "GET /products?active=true → returns only active products",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "BFF API Tests - Products",
+                  "projectName": "BFF API Tests - Products",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 159,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-02-19T03:50:54.630Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "dfce396d90f6eddde967-1f372cdae6d5cfea810f",
+              "file": "api/products.spec.ts",
+              "line": 66,
+              "column": 9
+            },
+            {
+              "title": "GET /products?active=false → returns only inactive/OOS products",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "BFF API Tests - Products",
+                  "projectName": "BFF API Tests - Products",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 144,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-02-19T03:50:54.799Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "dfce396d90f6eddde967-97675da26ed20a4811f2",
+              "file": "api/products.spec.ts",
+              "line": 73,
+              "column": 9
+            },
+            {
+              "title": "GET /products?_limit=2&_page=1 → paginates correctly",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "BFF API Tests - Products",
+                  "projectName": "BFF API Tests - Products",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 287,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-02-19T03:50:54.952Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "dfce396d90f6eddde967-7339d26ecf92167c002b",
+              "file": "api/products.spec.ts",
+              "line": 80,
+              "column": 9
+            },
+            {
+              "title": "GET /products?_sort=price&_order=asc → returns sorted by price ascending",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "BFF API Tests - Products",
+                  "projectName": "BFF API Tests - Products",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 148,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-02-19T03:50:55.248Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "dfce396d90f6eddde967-81ec861a93971809ac82",
+              "file": "api/products.spec.ts",
+              "line": 93,
+              "column": 9
+            },
+            {
+              "title": "GET /products/1 → returns single product",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "BFF API Tests - Products",
+                  "projectName": "BFF API Tests - Products",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 142,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-02-19T03:50:55.406Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "dfce396d90f6eddde967-72e6abfe69bde48fd2e2",
+              "file": "api/products.spec.ts",
+              "line": 103,
+              "column": 9
+            },
+            {
+              "title": "GET /products/9999 → returns 404 for missing product",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "BFF API Tests - Products",
+                  "projectName": "BFF API Tests - Products",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 146,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-02-19T03:50:55.558Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "dfce396d90f6eddde967-2bb9bcb964887ce0cb18",
+              "file": "api/products.spec.ts",
+              "line": 110,
+              "column": 9
+            },
+            {
+              "title": "POST /products → creates a new active product",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "BFF API Tests - Products",
+                  "projectName": "BFF API Tests - Products",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 151,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-02-19T03:50:55.713Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "dfce396d90f6eddde967-5ea821562eb8bb5bf858",
+              "file": "api/products.spec.ts",
+              "line": 117,
+              "column": 9
+            },
+            {
+              "title": "POST /products → creates an out-of-stock product",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "BFF API Tests - Products",
+                  "projectName": "BFF API Tests - Products",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 145,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-02-19T03:50:55.873Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "dfce396d90f6eddde967-756582a240e36de9d24e",
+              "file": "api/products.spec.ts",
+              "line": 128,
+              "column": 9
+            },
+            {
+              "title": "POST /products → price is stored as number, not string",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "BFF API Tests - Products",
+                  "projectName": "BFF API Tests - Products",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 147,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-02-19T03:50:56.028Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "dfce396d90f6eddde967-576db33da36ad2a97298",
+              "file": "api/products.spec.ts",
+              "line": 136,
+              "column": 9
+            },
+            {
+              "title": "PUT /products/2 → fully replaces product",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "BFF API Tests - Products",
+                  "projectName": "BFF API Tests - Products",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 146,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-02-19T03:50:56.184Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "dfce396d90f6eddde967-d5a34e059eb37724753a",
+              "file": "api/products.spec.ts",
+              "line": 146,
+              "column": 9
+            },
+            {
+              "title": "PATCH /products/3 → updates only stock",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "BFF API Tests - Products",
+                  "projectName": "BFF API Tests - Products",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 147,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-02-19T03:50:56.340Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "dfce396d90f6eddde967-d9c67c1fec64b4e14327",
+              "file": "api/products.spec.ts",
+              "line": 163,
+              "column": 9
+            },
+            {
+              "title": "PATCH /products/3 → deactivates a product",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "BFF API Tests - Products",
+                  "projectName": "BFF API Tests - Products",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 147,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-02-19T03:50:56.496Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "dfce396d90f6eddde967-aa381a1fadfe3f85229b",
+              "file": "api/products.spec.ts",
+              "line": 171,
+              "column": 9
+            },
+            {
+              "title": "PATCH /products/3 → updates price",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "BFF API Tests - Products",
+                  "projectName": "BFF API Tests - Products",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 147,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-02-19T03:50:56.651Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "dfce396d90f6eddde967-2de5175bc5054d2f356c",
+              "file": "api/products.spec.ts",
+              "line": 178,
+              "column": 9
+            },
+            {
+              "title": "DELETE /products/:id → deletes product and verifies 404 after",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "BFF API Tests - Products",
+                  "projectName": "BFF API Tests - Products",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 424,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-02-19T03:50:56.807Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "dfce396d90f6eddde967-9ff35b53978efdec58cf",
+              "file": "api/products.spec.ts",
+              "line": 185,
+              "column": 9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "api\\orders.spec.ts",
+      "file": "api/orders.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "🛒 Orders API — CRUD Operations",
+          "file": "api/orders.spec.ts",
+          "line": 12,
+          "column": 6,
+          "specs": [
+            {
+              "title": "GET /orders → returns list with correct order schema",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "BFF API Tests - Orders",
+                  "projectName": "BFF API Tests - Orders",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 201,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-02-19T03:51:01.076Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "6e8606aa58db7f4880a0-2dac8060dcc89f651512",
+              "file": "api/orders.spec.ts",
+              "line": 25,
+              "column": 9
+            },
+            {
+              "title": "GET /orders → all statuses are valid enum values",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "BFF API Tests - Orders",
+                  "projectName": "BFF API Tests - Orders",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 161,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-02-19T03:51:01.313Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "6e8606aa58db7f4880a0-11ca8070b0a98a03b1ca",
+              "file": "api/orders.spec.ts",
+              "line": 42,
+              "column": 9
+            },
+            {
+              "title": "GET /orders → all quantities are positive integers",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "BFF API Tests - Orders",
+                  "projectName": "BFF API Tests - Orders",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 162,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-02-19T03:51:01.485Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "6e8606aa58db7f4880a0-234486a7d60b837df718",
+              "file": "api/orders.spec.ts",
+              "line": 51,
+              "column": 9
+            },
+            {
+              "title": "GET /orders → all totals are positive numbers",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "BFF API Tests - Orders",
+                  "projectName": "BFF API Tests - Orders",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 152,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-02-19T03:51:01.659Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "6e8606aa58db7f4880a0-9bbc88fb2f7bc7dca532",
+              "file": "api/orders.spec.ts",
+              "line": 59,
+              "column": 9
+            },
+            {
+              "title": "GET /orders?userId=2 → filters orders by user",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "BFF API Tests - Orders",
+                  "projectName": "BFF API Tests - Orders",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 144,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-02-19T03:51:01.827Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "6e8606aa58db7f4880a0-5514c3e6d9c68ea2e9f5",
+              "file": "api/orders.spec.ts",
+              "line": 66,
+              "column": 9
+            },
+            {
+              "title": "GET /orders?status=pending → filters by status",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "BFF API Tests - Orders",
+                  "projectName": "BFF API Tests - Orders",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 130,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-02-19T03:51:01.982Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "6e8606aa58db7f4880a0-14d356976c236c0e622e",
+              "file": "api/orders.spec.ts",
+              "line": 73,
+              "column": 9
+            },
+            {
+              "title": "GET /orders?status=completed → filters completed orders",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "BFF API Tests - Orders",
+                  "projectName": "BFF API Tests - Orders",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 147,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-02-19T03:51:02.121Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "6e8606aa58db7f4880a0-4a0357841836e749892a",
+              "file": "api/orders.spec.ts",
+              "line": 80,
+              "column": 9
+            },
+            {
+              "title": "GET /orders?_sort=total&_order=desc → sorts by total descending",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "BFF API Tests - Orders",
+                  "projectName": "BFF API Tests - Orders",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 147,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-02-19T03:51:02.278Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "6e8606aa58db7f4880a0-9c72255f9eb5fc5ca0c7",
+              "file": "api/orders.spec.ts",
+              "line": 87,
+              "column": 9
+            },
+            {
+              "title": "GET /orders/1 → returns single order by ID",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "BFF API Tests - Orders",
+                  "projectName": "BFF API Tests - Orders",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 148,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-02-19T03:51:02.435Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "6e8606aa58db7f4880a0-a9a6cdeaa9dc48c43367",
+              "file": "api/orders.spec.ts",
+              "line": 97,
+              "column": 9
+            },
+            {
+              "title": "GET /orders/9999 → returns 404 for missing order",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "BFF API Tests - Orders",
+                  "projectName": "BFF API Tests - Orders",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 145,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-02-19T03:51:02.592Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "6e8606aa58db7f4880a0-b0e15b66ea0430cb0847",
+              "file": "api/orders.spec.ts",
+              "line": 105,
+              "column": 9
+            },
+            {
+              "title": "POST /orders → creates a new pending order",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "BFF API Tests - Orders",
+                  "projectName": "BFF API Tests - Orders",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 146,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-02-19T03:51:02.746Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "6e8606aa58db7f4880a0-5142c4f628df1021b451",
+              "file": "api/orders.spec.ts",
+              "line": 112,
+              "column": 9
+            },
+            {
+              "title": "POST /orders → creates a completed order",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "BFF API Tests - Orders",
+                  "projectName": "BFF API Tests - Orders",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 145,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-02-19T03:51:02.901Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "6e8606aa58db7f4880a0-403a2bff4248cd33cb85",
+              "file": "api/orders.spec.ts",
+              "line": 123,
+              "column": 9
+            },
+            {
+              "title": "POST /orders → total is stored correctly",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "BFF API Tests - Orders",
+                  "projectName": "BFF API Tests - Orders",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 150,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-02-19T03:51:03.054Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "6e8606aa58db7f4880a0-45369238d0f5c998dd81",
+              "file": "api/orders.spec.ts",
+              "line": 130,
+              "column": 9
+            },
+            {
+              "title": "PUT /orders/2 → fully replaces order",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "BFF API Tests - Orders",
+                  "projectName": "BFF API Tests - Orders",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 134,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-02-19T03:51:03.212Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "6e8606aa58db7f4880a0-f82b5afc28711f862816",
+              "file": "api/orders.spec.ts",
+              "line": 140,
+              "column": 9
+            },
+            {
+              "title": "PATCH /orders/1 → updates status to shipped",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "BFF API Tests - Orders",
+                  "projectName": "BFF API Tests - Orders",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 146,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-02-19T03:51:03.357Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "6e8606aa58db7f4880a0-5535f00b8262b0aa1675",
+              "file": "api/orders.spec.ts",
+              "line": 156,
+              "column": 9
+            },
+            {
+              "title": "PATCH /orders/1 → updates status to completed",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "BFF API Tests - Orders",
+                  "projectName": "BFF API Tests - Orders",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 148,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-02-19T03:51:03.511Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "6e8606aa58db7f4880a0-c4f0c6485ec2e12d1221",
+              "file": "api/orders.spec.ts",
+              "line": 166,
+              "column": 9
+            },
+            {
+              "title": "PATCH /orders/2 → cancels an order",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "BFF API Tests - Orders",
+                  "projectName": "BFF API Tests - Orders",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 146,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-02-19T03:51:03.668Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "6e8606aa58db7f4880a0-ff1afe57abba72c92748",
+              "file": "api/orders.spec.ts",
+              "line": 171,
+              "column": 9
+            },
+            {
+              "title": "PATCH /orders/3 → updates shipping address",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "BFF API Tests - Orders",
+                  "projectName": "BFF API Tests - Orders",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 149,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-02-19T03:51:03.822Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "6e8606aa58db7f4880a0-646c1b319ad36d8c04e1",
+              "file": "api/orders.spec.ts",
+              "line": 176,
+              "column": 9
+            },
+            {
+              "title": "DELETE /orders/:id → deletes order and verifies 404",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "BFF API Tests - Orders",
+                  "projectName": "BFF API Tests - Orders",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 427,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-02-19T03:51:03.980Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "6e8606aa58db7f4880a0-ab157b585bda97444af8",
+              "file": "api/orders.spec.ts",
+              "line": 183,
+              "column": 9
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "bff\\bff-scenarios.spec.ts",
+      "file": "bff/bff-scenarios.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "🔗 BFF Integration Scenarios",
+          "file": "bff/bff-scenarios.spec.ts",
+          "line": 24,
+          "column": 6,
+          "specs": [
+            {
+              "title": "Scenario: New user registers and places an order",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "BFF Integration Scenarios",
+                  "projectName": "BFF Integration Scenarios",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 640,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "  ✅ User created: ID=9, name=Alejandro Towne\n"
+                        },
+                        {
+                          "text": "  ✅ Product selected: ID=1, name=Wireless Headphones, price=99.99\n"
+                        },
+                        {
+                          "text": "  ✅ Order created: ID=8, status=pending, total=199.98\n"
+                        },
+                        {
+                          "text": "  ✅ Order verified: retrieval confirmed\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-02-19T03:51:08.306Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "4328703f2617fe47da5b-48dab2a91fa81612b272",
+              "file": "bff/bff-scenarios.spec.ts",
+              "line": 32,
+              "column": 9
+            },
+            {
+              "title": "Scenario: Dashboard aggregates users, products, and orders",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "BFF Integration Scenarios",
+                  "projectName": "BFF Integration Scenarios",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 166,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "  ✅ Dashboard metrics:\n"
+                        },
+                        {
+                          "text": "     Users: 9\n"
+                        },
+                        {
+                          "text": "     Active Products: 5/8\n"
+                        },
+                        {
+                          "text": "     Pending Orders: 3\n"
+                        },
+                        {
+                          "text": "     Total Revenue (completed): $1429.98\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-02-19T03:51:08.976Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "4328703f2617fe47da5b-c7689406523ade3d36e6",
+              "file": "bff/bff-scenarios.spec.ts",
+              "line": 66,
+              "column": 9
+            },
+            {
+              "title": "Scenario: User cancels an order and confirms status update",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "BFF Integration Scenarios",
+                  "projectName": "BFF Integration Scenarios",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 593,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "  ✅ Order 9 created: status=pending\n"
+                        },
+                        {
+                          "text": "  ✅ Order 9 updated: status=shipped\n"
+                        },
+                        {
+                          "text": "  ✅ Order 9 cancelled\n"
+                        },
+                        {
+                          "text": "  ✅ Final state verified: status=cancelled\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-02-19T03:51:09.155Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "4328703f2617fe47da5b-5a4be341ea110a2d23ab",
+              "file": "bff/bff-scenarios.spec.ts",
+              "line": 98,
+              "column": 9
+            },
+            {
+              "title": "Scenario: Fetch and filter a user's order history",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "BFF Integration Scenarios",
+                  "projectName": "BFF Integration Scenarios",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 290,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "  ✅ User loaded: Kristen Towne-Davis MD\n"
+                        },
+                        {
+                          "text": "  ✅ User has 7 orders\n"
+                        },
+                        {
+                          "text": "  ✅ Active orders: 5\n"
+                        },
+                        {
+                          "text": "  ✅ Total spent: $4459.92\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-02-19T03:51:09.764Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "4328703f2617fe47da5b-d1f28e0195b363d7fedc",
+              "file": "bff/bff-scenarios.spec.ts",
+              "line": 126,
+              "column": 9
+            },
+            {
+              "title": "Scenario: BFF checks product stock before allowing order creation",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "BFF Integration Scenarios",
+                  "projectName": "BFF Integration Scenarios",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 673,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "  ✅ In-stock products: 5\n"
+                        },
+                        {
+                          "text": "  ✅ Out-of-stock/inactive: 3\n"
+                        },
+                        {
+                          "text": "  ✅ Order created for in-stock product: Wireless Headphones\n"
+                        },
+                        {
+                          "text": "  ✅ Out-of-stock product verified: active=false, stock=0\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-02-19T03:51:10.064Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "4328703f2617fe47da5b-687f85e07e5916ead7b5",
+              "file": "bff/bff-scenarios.spec.ts",
+              "line": 152,
+              "column": 9
+            },
+            {
+              "title": "Scenario: Admin creates, updates, and archives a product",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "BFF Integration Scenarios",
+                  "projectName": "BFF Integration Scenarios",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 679,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "  ✅ Product created: ID=10\n"
+                        },
+                        {
+                          "text": "  ✅ Price reduced to $59.99\n"
+                        },
+                        {
+                          "text": "  ✅ Stock updated: 250 units\n"
+                        },
+                        {
+                          "text": "  ✅ Product archived (deactivated)\n"
+                        },
+                        {
+                          "text": "  ✅ Product no longer in active listings\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-02-19T03:51:10.746Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "4328703f2617fe47da5b-f132a8defd414128923d",
+              "file": "bff/bff-scenarios.spec.ts",
+              "line": 195,
+              "column": 9
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-02-19T03:50:37.424Z",
+    "duration": 34188.932,
+    "expected": 58,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

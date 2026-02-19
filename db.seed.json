@@ -1,0 +1,143 @@
+{
+    "users": [
+        {
+            "id": 1,
+            "name": "Alice Johnson",
+            "email": "alice@example.com",
+            "role": "admin",
+            "phone": "+1-202-555-0101",
+            "address": "123 Main St, New York, NY 10001",
+            "createdAt": "2024-01-15T08:00:00Z"
+        },
+        {
+            "id": 2,
+            "name": "Bob Smith",
+            "email": "bob@example.com",
+            "role": "customer",
+            "phone": "+1-202-555-0102",
+            "address": "456 Oak Ave, Los Angeles, CA 90001",
+            "createdAt": "2024-02-10T09:30:00Z"
+        },
+        {
+            "id": 3,
+            "name": "Carol White",
+            "email": "carol@example.com",
+            "role": "customer",
+            "phone": "+1-202-555-0103",
+            "address": "789 Pine Rd, Chicago, IL 60601",
+            "createdAt": "2024-03-05T11:00:00Z"
+        },
+        {
+            "id": 4,
+            "name": "David Brown",
+            "email": "david@example.com",
+            "role": "manager",
+            "phone": "+1-202-555-0104",
+            "address": "321 Elm St, Houston, TX 77001",
+            "createdAt": "2024-04-20T14:00:00Z"
+        }
+    ],
+    "products": [
+        {
+            "id": 1,
+            "name": "Wireless Headphones",
+            "category": "Electronics",
+            "price": 99.99,
+            "stock": 150,
+            "sku": "ELEC-WH-001",
+            "active": true,
+            "description": "Premium wireless headphones with noise cancellation",
+            "createdAt": "2024-01-01T00:00:00Z"
+        },
+        {
+            "id": 2,
+            "name": "Running Shoes",
+            "category": "Sports",
+            "price": 79.95,
+            "stock": 200,
+            "sku": "SPORT-RS-002",
+            "active": true,
+            "description": "Lightweight running shoes for all terrains",
+            "createdAt": "2024-01-05T00:00:00Z"
+        },
+        {
+            "id": 3,
+            "name": "Coffee Maker",
+            "category": "Kitchen",
+            "price": 49.99,
+            "stock": 75,
+            "sku": "KITCH-CM-003",
+            "active": true,
+            "description": "12-cup programmable coffee maker",
+            "createdAt": "2024-01-10T00:00:00Z"
+        },
+        {
+            "id": 4,
+            "name": "Yoga Mat",
+            "category": "Sports",
+            "price": 29.99,
+            "stock": 300,
+            "sku": "SPORT-YM-004",
+            "active": true,
+            "description": "Non-slip eco-friendly yoga mat",
+            "createdAt": "2024-01-15T00:00:00Z"
+        },
+        {
+            "id": 5,
+            "name": "Bluetooth Speaker",
+            "category": "Electronics",
+            "price": 59.99,
+            "stock": 0,
+            "sku": "ELEC-BS-005",
+            "active": false,
+            "description": "Portable waterproof Bluetooth speaker",
+            "createdAt": "2024-01-20T00:00:00Z"
+        }
+    ],
+    "orders": [
+        {
+            "id": 1,
+            "userId": 2,
+            "productId": 1,
+            "quantity": 2,
+            "status": "completed",
+            "total": 199.98,
+            "shippingAddress": "456 Oak Ave, Los Angeles, CA 90001",
+            "notes": "",
+            "createdAt": "2024-03-01T10:00:00Z"
+        },
+        {
+            "id": 2,
+            "userId": 3,
+            "productId": 3,
+            "quantity": 1,
+            "status": "pending",
+            "total": 49.99,
+            "shippingAddress": "789 Pine Rd, Chicago, IL 60601",
+            "notes": "Leave at door",
+            "createdAt": "2024-03-15T14:30:00Z"
+        },
+        {
+            "id": 3,
+            "userId": 2,
+            "productId": 4,
+            "quantity": 3,
+            "status": "shipped",
+            "total": 89.97,
+            "shippingAddress": "456 Oak Ave, Los Angeles, CA 90001",
+            "notes": "Gift wrap please",
+            "createdAt": "2024-04-01T09:00:00Z"
+        },
+        {
+            "id": 4,
+            "userId": 4,
+            "productId": 2,
+            "quantity": 1,
+            "status": "cancelled",
+            "total": 79.95,
+            "shippingAddress": "321 Elm St, Houston, TX 77001",
+            "notes": "",
+            "createdAt": "2024-04-10T16:00:00Z"
+        }
+    ]
+}

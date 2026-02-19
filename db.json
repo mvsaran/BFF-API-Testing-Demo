@@ -1,0 +1,316 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Alice Johnson",
+      "email": "alice@example.com",
+      "role": "admin",
+      "phone": "+1-202-555-0101",
+      "address": "123 Main St, New York, NY 10001",
+      "createdAt": "2024-01-15T08:00:00Z"
+    },
+    {
+      "name": "Kristen Towne-Davis MD",
+      "email": "fullreplace@bff.test",
+      "role": "manager",
+      "phone": "911-715-9305",
+      "address": "98883 Cole Oval, South Rosendo, Hawaii 44420-3860",
+      "createdAt": "2026-02-02T14:39:22.661Z",
+      "id": 2
+    },
+    {
+      "id": 3,
+      "name": "Carol White",
+      "email": "carol@example.com",
+      "role": "admin",
+      "phone": "+1-999-888-7777",
+      "address": "789 Pine Rd, Chicago, IL 60601",
+      "createdAt": "2024-03-05T11:00:00Z"
+    },
+    {
+      "id": 4,
+      "name": "David Brown",
+      "email": "david@example.com",
+      "role": "manager",
+      "phone": "+1-202-555-0104",
+      "address": "321 Elm St, Houston, TX 77001",
+      "createdAt": "2024-04-20T14:00:00Z"
+    },
+    {
+      "name": "Eugene Mueller",
+      "email": "testcreate@bff.test",
+      "role": "customer",
+      "phone": "(446) 387-2108 x65833",
+      "address": "99558 Arne Passage, Zenamouth, New York 76003",
+      "createdAt": "2026-02-09T02:27:15.610Z",
+      "id": 5
+    },
+    {
+      "name": "Leo Carroll",
+      "email": "antoinette28@yahoo.com",
+      "role": "admin",
+      "phone": "(960) 774-2256 x2216",
+      "address": "3464 Skylar Mill, Luisaborough, North Carolina 55730-1050",
+      "createdAt": "2026-01-21T10:29:07.786Z",
+      "id": 6
+    },
+    {
+      "name": "Dr. Douglas Wisoky",
+      "email": "duplicate@bff.test",
+      "role": "customer",
+      "phone": "367-245-6120 x288",
+      "address": "5467 Park Drive, East Eldred, Louisiana 06522",
+      "createdAt": "2026-01-26T19:42:40.153Z",
+      "id": 7
+    },
+    {
+      "name": "Dr. Douglas Wisoky",
+      "email": "duplicate@bff.test",
+      "role": "customer",
+      "phone": "367-245-6120 x288",
+      "address": "5467 Park Drive, East Eldred, Louisiana 06522",
+      "createdAt": "2026-01-26T19:42:40.153Z",
+      "id": 8
+    },
+    {
+      "name": "Alejandro Towne",
+      "email": "newcustomer@bff.test",
+      "role": "customer",
+      "phone": "612.418.2822",
+      "address": "954 S Washington Avenue, West Rhettborough, Nevada 86872",
+      "createdAt": "2026-01-24T09:02:11.674Z",
+      "id": 9
+    },
+    {
+      "name": "Aubrey Reinger DDS",
+      "email": "ara.gibson@gmail.com",
+      "role": "customer",
+      "phone": "(383) 268-5749 x18194",
+      "address": "840 Victoria Road, Kochport, Oklahoma 45938",
+      "createdAt": "2026-02-12T06:36:38.981Z",
+      "id": 10
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "Wireless Headphones",
+      "category": "Electronics",
+      "price": 99.99,
+      "stock": 150,
+      "sku": "ELEC-WH-001",
+      "active": true,
+      "description": "Premium wireless headphones with noise cancellation",
+      "createdAt": "2024-01-01T00:00:00Z"
+    },
+    {
+      "name": "Updated Product Name",
+      "category": "Kitchen",
+      "price": 123.45,
+      "stock": 351,
+      "sku": "TOY-B4F15P",
+      "active": true,
+      "description": "Andy shoes are designed to keeping in mind durability as well as trends, the most stylish range of shoes & sandals",
+      "createdAt": "2025-12-12T07:31:47.847Z",
+      "id": 2
+    },
+    {
+      "id": 3,
+      "name": "Coffee Maker",
+      "category": "Kitchen",
+      "price": 25,
+      "stock": 0,
+      "sku": "KITCH-CM-003",
+      "active": false,
+      "description": "12-cup programmable coffee maker",
+      "createdAt": "2024-01-10T00:00:00Z"
+    },
+    {
+      "id": 4,
+      "name": "Yoga Mat",
+      "category": "Sports",
+      "price": 29.99,
+      "stock": 300,
+      "sku": "SPORT-YM-004",
+      "active": true,
+      "description": "Non-slip eco-friendly yoga mat",
+      "createdAt": "2024-01-15T00:00:00Z"
+    },
+    {
+      "id": 5,
+      "name": "Bluetooth Speaker",
+      "category": "Electronics",
+      "price": 59.99,
+      "stock": 0,
+      "sku": "ELEC-BS-005",
+      "active": false,
+      "description": "Portable waterproof Bluetooth speaker",
+      "createdAt": "2024-01-20T00:00:00Z"
+    },
+    {
+      "name": "Refined Frozen Tuna",
+      "category": "Electronics",
+      "price": 605,
+      "stock": 259,
+      "sku": "TOY-VWLX1W",
+      "active": true,
+      "description": "The automobile layout consists of a front-engine design, with transaxle-type transmissions mounted at the rear of the engine and four wheel drive",
+      "createdAt": "2026-02-13T17:54:38.341Z",
+      "id": 6
+    },
+    {
+      "name": "Ergonomic Bronze Hat",
+      "category": "Clothing",
+      "price": 659,
+      "stock": 0,
+      "sku": "CLO-YSH01J",
+      "active": false,
+      "description": "The automobile layout consists of a front-engine design, with transaxle-type transmissions mounted at the rear of the engine and four wheel drive",
+      "createdAt": "2026-01-16T18:40:55.371Z",
+      "id": 7
+    },
+    {
+      "name": "Fantastic Metal Car",
+      "category": "Electronics",
+      "price": 199.99,
+      "stock": 227,
+      "sku": "ELE-7YANW0",
+      "active": true,
+      "description": "Carbonite web goalkeeper gloves are ergonomically designed to give easy fit",
+      "createdAt": "2026-01-26T06:53:59.299Z",
+      "id": 8
+    },
+    {
+      "name": "Out of Stock Item",
+      "category": "Electronics",
+      "price": 49.99,
+      "stock": 0,
+      "active": false,
+      "description": "Currently unavailable",
+      "id": 9
+    },
+    {
+      "name": "New Collection Jacket",
+      "category": "Clothing",
+      "price": 59.99,
+      "stock": 250,
+      "sku": "KIT-N9TKYF",
+      "active": false,
+      "description": "The Nagasaki Lander is the trademarked name of several series of Nagasaki sport bikes, that started with the 1984 ABC800J",
+      "createdAt": "2025-12-18T23:03:07.490Z",
+      "id": 10
+    }
+  ],
+  "orders": [
+    {
+      "id": 1,
+      "userId": 2,
+      "productId": 1,
+      "quantity": 2,
+      "status": "completed",
+      "total": 199.98,
+      "shippingAddress": "456 Oak Ave, Los Angeles, CA 90001",
+      "notes": "",
+      "createdAt": "2024-03-01T10:00:00Z"
+    },
+    {
+      "userId": 2,
+      "productId": 1,
+      "quantity": 5,
+      "status": "cancelled",
+      "total": 499.95,
+      "shippingAddress": "9869 Jefferson Street, Lake Korey, Arizona",
+      "notes": "",
+      "createdAt": "2026-01-27T03:53:38.757Z",
+      "id": 2
+    },
+    {
+      "id": 3,
+      "userId": 2,
+      "productId": 4,
+      "quantity": 3,
+      "status": "shipped",
+      "total": 89.97,
+      "shippingAddress": "999 New Street, Austin, TX",
+      "notes": "Gift wrap please",
+      "createdAt": "2024-04-01T09:00:00Z"
+    },
+    {
+      "id": 4,
+      "userId": 4,
+      "productId": 2,
+      "quantity": 1,
+      "status": "cancelled",
+      "total": 79.95,
+      "shippingAddress": "321 Elm St, Houston, TX 77001",
+      "notes": "",
+      "createdAt": "2024-04-10T16:00:00Z"
+    },
+    {
+      "userId": 2,
+      "productId": 1,
+      "quantity": 2,
+      "status": "pending",
+      "total": 2640,
+      "shippingAddress": "155 15th Street, Kansas City, Pennsylvania",
+      "notes": "Cito venio tamquam debilito ventus uxor tandem.",
+      "createdAt": "2026-02-02T15:12:49.297Z",
+      "id": 5
+    },
+    {
+      "userId": 2,
+      "productId": 1,
+      "quantity": 5,
+      "status": "completed",
+      "total": 1230,
+      "shippingAddress": "4989 Quitzon Course, South Calistaside, Wisconsin",
+      "notes": "Infit comes alter cogo adstringo uterque.",
+      "createdAt": "2026-01-28T23:09:20.681Z",
+      "id": 6
+    },
+    {
+      "userId": 2,
+      "productId": 1,
+      "quantity": 3,
+      "status": "pending",
+      "total": 299.97,
+      "shippingAddress": "917 Ova Skyway, Lake Kendrickfurt, South Carolina",
+      "notes": "",
+      "createdAt": "2026-01-27T14:24:38.732Z",
+      "id": 7
+    },
+    {
+      "userId": 9,
+      "productId": 1,
+      "quantity": 2,
+      "status": "pending",
+      "total": 199.98,
+      "shippingAddress": "954 S Washington Avenue, West Rhettborough, Nevada 86872",
+      "notes": "",
+      "createdAt": "2026-02-06T08:42:47.271Z",
+      "id": 8
+    },
+    {
+      "userId": 2,
+      "productId": 1,
+      "quantity": 7,
+      "status": "cancelled",
+      "total": 2058,
+      "shippingAddress": "121 Kunde Mountain, Larkinbury, Illinois",
+      "notes": "",
+      "createdAt": "2026-02-07T14:51:07.325Z",
+      "id": 9
+    },
+    {
+      "userId": 10,
+      "productId": 1,
+      "quantity": 1,
+      "status": "pending",
+      "total": 99.99,
+      "shippingAddress": "127 Lafayette Mount, New Shaniefort, California",
+      "notes": "",
+      "createdAt": "2026-02-08T23:55:50.867Z",
+      "id": 10
+    }
+  ]
+}
